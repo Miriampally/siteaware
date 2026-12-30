@@ -34,6 +34,7 @@ and a positive control (a real signal is detected within hospitals).
 ## Scripts from the paper
 - `scripts/run_harmonisation.py`: pre-specified harmonisation experiment (none / centring / centring + scaling).
 - `scripts/run_power.py`: power of tests B and C for artificial signals of known size.
+- cripts/run_bootstrap_ci.py: 95% bootstrap confidence intervals for the within-site AUC of each harmonisation variant.
 
 ## Caveats
 - Within-site scoring removes the between-hospital shortcut but not hospital-specific processing differences inside a hospital.
