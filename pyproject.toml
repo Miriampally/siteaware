@@ -1,0 +1,13 @@
+[project]
+name = "siteaware"
+version = "0.1.0"
+description = "Hospital-controlled evaluation for image-based classifiers (within-site AUC, leave-one-site-out, within-site permutation tests)"
+requires-python = ">=3.9"
+dependencies = ["numpy", "scikit-learn", "pandas"]
+license = { text = "MIT" }
+authors = [{ name = "Miriampally Venkata Raghavendra" }, { name = "Neelapala Anil Kumar" }]
+[build-system]
+requires = ["setuptools"]
+build-backend = "setuptools.build_meta"
+[tool.setuptools]
+packages = ["siteaware"]
